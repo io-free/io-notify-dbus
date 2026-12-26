@@ -2,7 +2,7 @@
 
 Blocking libdbus host of the io-notify requests
 
-The notify module of an [io-free](https://github.com/pimalaya/io-free) application's catalogue, answering the [io-notify](https://github.com/pimalaya/io-notify) request through the freedesktop.org Notifications interface of the session bus, over [libdbus](https://docs.rs/dbus). An application names it in its `app!` and runs every protocol's coroutines on the `App` it gets.
+The notify module of an [io-free](https://github.com/io-free/io-free) application's catalogue, answering the [io-notify](https://github.com/io-free/io-notify) request through the freedesktop.org Notifications interface of the session bus, over [libdbus](https://docs.rs/dbus). An application names it in its `app!` and runs every protocol's coroutines on the `App` it gets.
 
 ```rust
 use io_free::{app, io::Io, run::Run, vocab::Yields};
